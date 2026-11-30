@@ -1,143 +1,144 @@
 # 来源: https://github.com/LauDaR0/emby/blob/main/zhilian.list
+# 注意：源文件为 Surge 格式 DOMAIN,xxx，已转为 QX 格式 host,xxx；以后同步需重新转换
 #emby直连
 
 #西瓜
-DOMAIN,us.chilledmelon.com
-DOMAIN,us.697758.xyz
+host,us.chilledmelon.com
+host,us.697758.xyz
 
 #叔服
-DOMAIN,emby3.mcjoker.xyz
+host,emby3.mcjoker.xyz
 
 #特卡
-DOMAIN,emby.carlos.trade
-DOMAIN,cf.carlos.trad
+host,emby.carlos.trade
+host,cf.carlos.trad
 
 #起点站
-DOMAIN,test.28.al
+host,test.28.al
 
 #惊蛰
-DOMAIN,emby.jingzhe.pro
+host,emby.jingzhe.pro
 
 #豆瓣
-DOMAIN,onatoshi.114514.quest
+host,onatoshi.114514.quest
 
 #Shrek
-DOMAIN,public.shrekmedia.org
+host,public.shrekmedia.org
 
 #nya
-DOMAIN,emby.bangumi.ca
+host,emby.bangumi.ca
 
 #HOHAI
-DOMAIN,emby.hohai.eu.org
+host,emby.hohai.eu.org
 
 #HOHAI
-DOMAIN,emby-npo.hohai.eu.org
+host,emby-npo.hohai.eu.org
 
 #月饼
-DOMAIN,emby.my
-DOMAIN,speedtest-babybus.apple-cdn.net
+host,emby.my
+host,speedtest-babybus.apple-cdn.net
 
 #佬友记
-DOMAIN,lyj.ysz.dpdns.org
-DOMAIN,emby.605305.xyz
+host,lyj.ysz.dpdns.org
+host,emby.605305.xyz
 
 #麦当劳  
-DOMAIN,saodu6.top
-DOMAIN,saodu6.cn
-DOMAIN,5165163.xyz
-DOMAIN,ty302.saodu.wang
+host,saodu6.top
+host,saodu6.cn
+host,5165163.xyz
+host,ty302.saodu.wang
 
 #OKemby
-DOMAIN,link00.okemby.org
-DOMAIN,link01.okemby.org
+host,link00.okemby.org
+host,link01.okemby.org
 
 #404
-DOMAIN,ns1e.notfounda.shop
-DOMAIN,ccccddddnnnn.notfounda.shop
-DOMAIN,embyxb.vvprovip.top
+host,ns1e.notfounda.shop
+host,ccccddddnnnn.notfounda.shop
+host,embyxb.vvprovip.top
 
 #ETFLIX
-DOMAIN,goemby.entertang.work
-DOMAIN,goemby.etflix.lol
-DOMAIN,embygogo.entertang.work
+host,goemby.entertang.work
+host,goemby.etflix.lol
+host,embygogo.entertang.work
 
 #EMOS
-DOMAIN,video.emos.best
+host,video.emos.best
 
 #二刺螈
-DOMAIN,default.cdn.bgp.yt
+host,default.cdn.bgp.yt
 
 #无拘
-DOMAIN,faemby.vip
+host,faemby.vip
 
 #叶子
-DOMAIN,wp.lyezi.cc
-DOMAIN,yp.lyezi.cc
+host,wp.lyezi.cc
+host,yp.lyezi.cc
 
 #鲲鹏
-DOMAIN,emby.rochub.xyz
-DOMAIN,emby.cf.rochub.xyz
+host,emby.rochub.xyz
+host,emby.cf.rochub.xyz
 
 #We
-DOMAIN,a.wedg.top
-DOMAIN,cmcc.wedg.top
-DOMAIN,us.wedg.top
-DOMAIN,cf.wedg.top
-DOMAIN,tt.wedg.top
+host,a.wedg.top
+host,cmcc.wedg.top
+host,us.wedg.top
+host,cf.wedg.top
+host,tt.wedg.top
 
 #鸡窝    
-DOMAIN,emby.sadchicktv.com
-DOMAIN,emby2.sadchicktv.com
+host,emby.sadchicktv.com
+host,emby2.sadchicktv.com
 
 #小虾米
-DOMAIN,emby.kingemby.xyz
+host,emby.kingemby.xyz
 
 #cc
-DOMAIN,ccemby.eu.org
+host,ccemby.eu.org
 
 #牛逼
-DOMAIN,cm.772111.xyz
+host,cm.772111.xyz
 
 #予初
-DOMAIN,aaa.yusen6.ccwu.cc
-DOMAIN,emby.yusen.us.ci
-DOMAIN,embya.yusen.cyou
-DOMAIN,emby.yusen.cc.cd
-DOMAIN,13.yusen.cyou
+host,aaa.yusen6.ccwu.cc
+host,emby.yusen.us.ci
+host,embya.yusen.cyou
+host,emby.yusen.cc.cd
+host,13.yusen.cyou
 
 #二楼
-DOMAIN,emby.huangmin.cc.cd
-DOMAIN,emby2.huangmin.cc.cd
-DOMAIN,2l.585820.xyz
+host,emby.huangmin.cc.cd
+host,emby2.huangmin.cc.cd
+host,2l.585820.xyz
 
 #宸澄
-DOMAIN,embycc.wybcs.work
+host,embycc.wybcs.work
 
 #茶包
-DOMAIN,tbagemby.tbag.dpdns.org
-DOMAIN,emby.tbag.qzz.io
+host,tbagemby.tbag.dpdns.org
+host,emby.tbag.qzz.io
 
 #流影社
-DOMAIN,awsjp.panelio.org
+host,awsjp.panelio.org
 
 #宸宇
-DOMAIN,hk2.dylan.xin
-DOMAIN,media.dylan.xin
+host,hk2.dylan.xin
+host,media.dylan.xin
 
 #乐呵(香港直连线路)
-DOMAIN,emby.vincent253.us.ci
+host,emby.vincent253.us.ci
 
 #乐观
-DOMAIN,emby.dijia.de
-DOMAIN,yxrkemby.haosao.de
-DOMAIN,emby.haosao.de
+host,emby.dijia.de
+host,yxrkemby.haosao.de
+host,emby.haosao.de
 
 #BDL
-DOMAIN,bdl-in.ccwu.cc
+host,bdl-in.ccwu.cc
 
 #略略略
-DOMAIN,emby1.5671234.xyz
-DOMAIN,emby2.5671234.xyz
+host,emby1.5671234.xyz
+host,emby2.5671234.xyz
 
 #厨子
-DOMAIN,大厨永远的神.ibukifuko.tech
+host,大厨永远的神.ibukifuko.tech
