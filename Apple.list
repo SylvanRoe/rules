@@ -3,6 +3,7 @@
 # 客户端绑定策略: 自动选择 / 节点选择 / PROXY
 # 包含 Apple Intelligence、Siri 与 Private Relay 服务
 # 官方参考: https://support.apple.com/en-us/101555
+# 2026-12-01: ChatGPT / OpenAI 已拆出至 ChatGPT.list，本文件只留 Apple
 # ==========================================
 
 # 1. 域名后缀匹配 (包含该域名及所有子域名)
@@ -44,50 +45,3 @@ DOMAIN-KEYWORD,siri
 
 # 4. 远程固定 IP 网段
 # (DNS 解析直连或经代理转发)
-
-# ==========================================
-# 补充：ChatGPT / OpenAI
-# 来源: https://github.com/LauDaR0/emby/blob/main/chatgpt.list
-# 另对照: https://github.com/LauDaR0/emby/blob/main/AppleAI.list（与现有 Apple 规则重复，无新增）
-# ==========================================
-
-# ChatGPT / OpenAI（ChatGPT、Sora、Codex、Search）
-
-# ===== 主域 =====
-DOMAIN-SUFFIX,openai.com
-DOMAIN-SUFFIX,chatgpt.com
-DOMAIN-SUFFIX,oaistatic.com
-DOMAIN-SUFFIX,oaiusercontent.com
-DOMAIN-SUFFIX,openai.fm
-DOMAIN-SUFFIX,sora.com
-DOMAIN-SUFFIX,chatgpt.site
-DOMAIN-SUFFIX,chat.com
-DOMAIN-SUFFIX,ai.com
-DOMAIN-SUFFIX,searchgpt.com
-
-# ===== CDN / 静态资源 / 存储 =====
-DOMAIN,chat.openai.com.cdn.cloudflare.net
-DOMAIN-SUFFIX,openaicom.imgix.net
-DOMAIN-SUFFIX,openaiapi-site.azureedge.net
-DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
-DOMAIN,openaicomproductionae4b.blob.core.windows.net
-DOMAIN,production-openaicom-storage.azureedge.net
-
-# ===== 人机验证（须与主域同出口，否则验证死循环） =====
-DOMAIN,challenges.cloudflare.com
-DOMAIN-SUFFIX,arkoselabs.com
-
-# ===== 语音模式 LiveKit =====
-DOMAIN-SUFFIX,livekit.cloud
-
-# ===== 地区判定 / 特性开关（缺一即报“地区不可用”） =====
-DOMAIN-SUFFIX,statsig.com
-DOMAIN-SUFFIX,statsigapi.net
-DOMAIN-SUFFIX,oaistatsig.com
-DOMAIN-SUFFIX,featuregates.org
-DOMAIN-SUFFIX,prodregistryv2.org
-
-# ===== 兜底关键词 =====
-DOMAIN-KEYWORD,openai
-DOMAIN-KEYWORD,chatgpt
-DOMAIN-KEYWORD,sora

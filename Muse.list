@@ -1,0 +1,10 @@
+# ==========================================
+# Muse AI
+# 来源: https://rules.aapls.com/RuleSet/Ai.list（Muse AI 一节）
+# 2026-12-01 新建；QX 原生格式
+# ==========================================
+
+host-suffix,muse.ai
+host,production.museai.com
+host,meta-ohttp-config-prod.fastly-edge.com
+host,meta-ohttp-relay-prod.fastly-edge.com
