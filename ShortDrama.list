@@ -1,0 +1,57 @@
+# ==========================================
+# 短剧直连 (ShortDrama.list)
+# 红果、抖音、七猫、星芽、喜番、河马、火龙、好看、围观等短剧/视频应用直连
+# 来源: 用户提供（Surge 格式转 QX 原生；裸 DOMAIN 已转 host）
+# 2026-12-05: 新建；裸 DOMAIN 已转 QX 原生 host；通用 GEOIP,CN 作兜底
+# ==========================================
+
+# 红果、抖音及弹幕
+DOMAIN-SUFFIX,fqnovel.com
+DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,amemv.com
+DOMAIN-SUFFIX,douyin.com
+DOMAIN-SUFFIX,iesdouyin.com
+DOMAIN-SUFFIX,douyinvod.com
+DOMAIN-SUFFIX,douyinpic.com
+DOMAIN-SUFFIX,byteimg.com
+DOMAIN-SUFFIX,fqnovelpic.com
+DOMAIN-SUFFIX,bytegecko.com
+DOMAIN-SUFFIX,bytednsdoc.com
+
+# 七猫
+DOMAIN-SUFFIX,qmplaylet.com
+DOMAIN-SUFFIX,wtzw.com
+
+# 星芽
+DOMAIN-SUFFIX,whjzjx.cn
+DOMAIN-SUFFIX,shytkjgs.com
+DOMAIN-SUFFIX,xingya.com.cn
+DOMAIN-SUFFIX,rongjuwh.cn
+
+# 喜番
+DOMAIN-SUFFIX,kuaishou.com
+DOMAIN-SUFFIX,adukwai.com
+
+# 河马
+DOMAIN-SUFFIX,zqqds.cn
+DOMAIN-SUFFIX,kuaikaw.cn
+DOMAIN-SUFFIX,cbread.cn
+
+# 火龙及弹幕
+DOMAIN-SUFFIX,kairos.qq.com
+DOMAIN-SUFFIX,video.qq.com
+DOMAIN-SUFFIX,manju.v.qq.com
+DOMAIN-SUFFIX,tc.qq.com
+DOMAIN-SUFFIX,qpic.cn
+
+# 好看、柚漫剧
+host,sv.baidu.com
+host,yo.baidu.com
+DOMAIN-SUFFIX,bdstatic.com
+
+# 围观
+DOMAIN-SUFFIX,9ddm.com
+
+# 通用兜底（中国 IP 直连）
+# 用户原话：通用 geoip:cn / geosite:cn 也行；QX 没有 GEOSITE，只保留 GEOIP,CN
+GEOIP,CN
