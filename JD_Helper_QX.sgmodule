@@ -1,0 +1,10 @@
+#!name=京东助手（只比价干净版）
+#!desc=京东商品页历史价格图表。基于 githubdulong/Script 的 JD_Helper 修改：参数写死为空联盟/京推推、disable_notice=false，只比价不转链不发返利通知，避免 QX 导入 Surge 模块时占位符未替换被当真参数。
+#!author=SylvanRoe（上游脚本 githubdulong）
+
+[Script]
+京东助手 = type=http-response,pattern=^https:\/\/in\.m\.jd\.com\/product\/.+?\.html,requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/githubdulong/Script/master/jd_price1.js,argument=jd_union_id=null&jd_position_id=null&jtt_appid=null&jtt_appkey=null&engine=auto&timeout=120&disable_notice=false&theme_time=7-19
+慢慢买CK = type=http-request,pattern=^https?:\/\/apapia-sqk-weblogic\.manmanbuy\.com/baoliao\/center\/menu,requires-body=1,max-size=0,binary-body-mode=0,script-path=https://raw.githubusercontent.com/githubdulong/Script/master/jd_price1.js,timeout=30
+
+[MITM]
+hostname = %APPEND% in.m.jd.com, lite-in.m.jd.com, apapia-sqk-weblogic.manmanbuy.com
